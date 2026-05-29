@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #0F1115;
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Add any global base styles here */
+#root {
+  min-height: 100vh;
+}
